@@ -1,0 +1,11 @@
+{
+  "name": "ShieldGuard Sales Manager",
+  "short_name": "ShieldGuard",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f6f5",
+  "theme_color": "#062f2b",
+  "icons": []
+}
